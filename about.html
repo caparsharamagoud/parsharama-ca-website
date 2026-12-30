@@ -1,0 +1,770 @@
+
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>About Our Firm | PARSHARAMA GOUD &amp; CO., Chartered Accountants</title>
+
+  <meta name="description" content="Learn about PARSHARAMA GOUD & CO., Chartered Accountants, based in Nizampet, Hyderabad. Discover our professional approach, qualifications and services.">
+
+  <meta name="robots" content="index, follow">
+
+  <link rel="canonical" href="https://www.parsharamagoudandco.com/about.html">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #10243b;
+      --navy-deep: #0a192a;
+      --gold: #b99a5b;
+      --gold-light: #d7c18f;
+      --ink: #253447;
+      --muted: #687789;
+      --paper: #f7f7f4;
+      --white: #ffffff;
+      --line: #e7e9ec;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1160px, 90%);
+      margin: auto;
+    }
+
+    .topbar {
+      background: var(--navy-deep);
+      color: #d8e0e8;
+      font-size: 12px;
+      padding: 9px 0;
+    }
+
+    .topbar .container {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    header {
+      background: white;
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .navigation {
+      min-height: 86px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .brand {
+      color: var(--navy);
+      font-weight: 700;
+      letter-spacing: .07em;
+      font-size: 15px;
+      line-height: 1.35;
+    }
+
+    .brand small {
+      display: block;
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .19em;
+      margin-top: 5px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #425165;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: #a27c3c;
+    }
+
+    .nav-contact {
+      background: var(--navy);
+      color: white;
+      padding: 12px 18px;
+    }
+
+    .page-hero {
+      background:
+        linear-gradient(110deg, rgba(9,25,43,.97), rgba(20,45,70,.91)),
+        var(--navy);
+      color: white;
+      padding: 100px 0 92px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .page-hero::after {
+      content: "";
+      position: absolute;
+      width: 420px;
+      height: 420px;
+      border: 1px solid rgba(215,193,143,.25);
+      border-radius: 50%;
+      right: -100px;
+      top: -180px;
+    }
+
+    .eyebrow {
+      color: var(--gold-light);
+      text-transform: uppercase;
+      font-size: 11px;
+      letter-spacing: .2em;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 600;
+    }
+
+    .page-hero h1 {
+      font-size: clamp(40px, 6vw, 65px);
+      line-height: 1.13;
+      max-width: 750px;
+      margin-bottom: 22px;
+    }
+
+    .page-hero p {
+      max-width: 650px;
+      color: #d5dee7;
+      font-size: 16px;
+    }
+
+    .gold-line {
+      width: 65px;
+      height: 3px;
+      background: var(--gold);
+      margin: 28px 0;
+    }
+
+    .breadcrumb {
+      font-size: 12px;
+      color: #c5d0dc;
+      margin-top: 30px;
+    }
+
+    .breadcrumb a {
+      color: var(--gold-light);
+    }
+
+    .section {
+      padding: 95px 0;
+    }
+
+    .section-kicker {
+      color: #a27c3c;
+      text-transform: uppercase;
+      letter-spacing: .18em;
+      font-size: 11px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      color: var(--navy);
+      font-size: clamp(31px, 4vw, 43px);
+      line-height: 1.25;
+      margin-bottom: 22px;
+    }
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 75px;
+      align-items: center;
+    }
+
+    .intro-copy p {
+      color: var(--muted);
+      margin-bottom: 18px;
+      font-size: 15px;
+    }
+
+    .profile-panel {
+      background: var(--paper);
+      padding: 28px;
+      border: 1px solid var(--line);
+    }
+
+    .profile-panel img {
+      width: 100%;
+      height: 430px;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      background: #e9e9e9;
+    }
+
+    .profile-caption {
+      padding-top: 20px;
+    }
+
+    .profile-caption h3 {
+      color: var(--navy);
+      font-size: 23px;
+    }
+
+    .profile-caption p {
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 4px;
+    }
+
+    .values-section {
+      background: var(--paper);
+    }
+
+    .center-heading {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 48px;
+    }
+
+    .center-heading .gold-line {
+      margin: 22px auto;
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .value-card {
+      background: white;
+      border: 1px solid var(--line);
+      padding: 35px 30px;
+      min-height: 220px;
+      transition: .25s ease;
+    }
+
+    .value-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold-light);
+    }
+
+    .value-number {
+      color: var(--gold);
+      font-family: 'Playfair Display', serif;
+      font-size: 27px;
+      margin-bottom: 15px;
+    }
+
+    .value-card h3 {
+      color: var(--navy);
+      font-size: 21px;
+      margin-bottom: 12px;
+    }
+
+    .value-card p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .credentials {
+      background: var(--navy);
+      color: white;
+    }
+
+    .credentials .section-title {
+      color: white;
+    }
+
+    .credentials .section-kicker {
+      color: var(--gold-light);
+    }
+
+    .credentials-grid {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 65px;
+      align-items: start;
+    }
+
+    .credentials-intro p {
+      color: #c6d1dc;
+      font-size: 14px;
+    }
+
+    .credential-list {
+      list-style: none;
+    }
+
+    .credential-list li {
+      border-bottom: 1px solid rgba(255,255,255,.15);
+      padding: 15px 0;
+      color: #e2e8ee;
+      font-size: 14px;
+    }
+
+    .credential-list li::before {
+      content: "◆";
+      color: var(--gold-light);
+      font-size: 10px;
+      margin-right: 13px;
+    }
+
+    .approach {
+      background: white;
+    }
+
+    .approach-box {
+      background: var(--paper);
+      border-left: 4px solid var(--gold);
+      padding: 40px 45px;
+    }
+
+    .approach-box p {
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 850px;
+    }
+
+    .cta {
+      background: #f3f1eb;
+      padding: 75px 0;
+      text-align: center;
+    }
+
+    .cta h2 {
+      color: var(--navy);
+      font-size: 35px;
+      margin-bottom: 15px;
+    }
+
+    .cta p {
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 14px 24px;
+      background: var(--navy);
+      color: white;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .06em;
+      transition: .2s;
+    }
+
+    .button:hover {
+      background: #203d5d;
+    }
+
+    footer {
+      background: var(--navy-deep);
+      color: #c4ced8;
+      padding: 45px 0 25px;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      padding-bottom: 25px;
+      border-bottom: 1px solid rgba(255,255,255,.14);
+    }
+
+    .footer-brand {
+      color: white;
+      font-weight: 700;
+      letter-spacing: .07em;
+    }
+
+    .footer-location {
+      font-size: 12px;
+    }
+
+    .footer-bottom {
+      padding-top: 20px;
+      font-size: 11px;
+      color: #aab6c2;
+    }
+
+    @media(max-width: 850px) {
+      .navigation {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 0;
+      }
+
+      nav {
+        flex-wrap: wrap;
+        gap: 13px 20px;
+      }
+
+      .intro-grid,
+      .credentials-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .values-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .profile-panel img {
+        height: 390px;
+      }
+    }
+
+    @media(max-width: 550px) {
+      .page-hero {
+        padding: 70px 0;
+      }
+
+      .section {
+        padding: 65px 0;
+      }
+
+      .values-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .profile-panel {
+        padding: 17px;
+      }
+
+      .profile-panel img {
+        height: 350px;
+      }
+
+      .approach-box {
+        padding: 28px 23px;
+      }
+
+      .cta h2 {
+        font-size: 29px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="topbar">
+    <div class="container">
+      <span>Chartered Accountants · Nizampet, Hyderabad</span>
+      <span>Professional Services | Audit | Taxation | Compliance</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container navigation">
+
+      <a href="index.html" class="brand">
+        PARSHARAMA GOUD &amp; CO.
+        <small>CHARTERED ACCOUNTANTS</small>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="services.html">Services</a>
+        <a href="principal.html">Principal</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html" class="nav-contact">Contact</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+
+        <div class="eyebrow">About our firm</div>
+
+        <h1>
+          Professional insight.<br>
+          Responsible practice.
+        </h1>
+
+        <div class="gold-line"></div>
+
+        <p>
+          An independent Chartered Accountancy practice committed
+          to professional ethics, thoughtful advice and dependable
+          support across audit, taxation and regulatory compliance.
+        </p>
+
+        <div class="breadcrumb">
+          <a href="index.html">Home</a> &nbsp; / &nbsp; About the Firm
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container intro-grid">
+
+        <div class="intro-copy">
+
+          <div class="section-kicker">Who we are</div>
+
+          <h2 class="section-title">
+            A professional practice built on integrity and diligence.
+          </h2>
+
+          <div class="gold-line"></div>
+
+          <p>
+            PARSHARAMA GOUD &amp; CO. is a Chartered Accountancy
+            practice based in Nizampet, Hyderabad, Telangana.
+            The practice provides professional services in audit,
+            income-tax, GST, TDS and corporate compliance.
+          </p>
+
+          <p>
+            Led by CA. Parsharama Goud, the practice works with
+            businesses, organisations, professionals and individuals
+            on accounting, assurance, taxation and regulatory matters.
+          </p>
+
+          <p>
+            Our approach places importance on understanding the
+            assignment, applying relevant professional standards,
+            maintaining confidentiality and communicating clearly
+            with clients.
+          </p>
+
+        </div>
+
+        <div class="profile-panel">
+
+          <img
+            src="SRI06757.JPG.jpeg"
+            alt="CA Parsharama Goud, Chartered Accountant"
+          >
+
+          <div class="profile-caption">
+            <h3>CA. Parsharama Goud</h3>
+            <p>Founder &amp; Principal · Chartered Accountant</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section values-section">
+      <div class="container">
+
+        <div class="center-heading">
+          <div class="section-kicker">Our principles</div>
+          <h2 class="section-title">The values behind our work</h2>
+          <div class="gold-line"></div>
+          <p>
+            Professional responsibility and careful execution
+            guide the way we approach every assignment.
+          </p>
+        </div>
+
+        <div class="values-grid">
+
+          <article class="value-card">
+            <div class="value-number">01</div>
+            <h3>Integrity</h3>
+            <p>
+              Upholding ethical conduct, independence and
+              professional responsibility in our work.
+            </p>
+          </article>
+
+          <article class="value-card">
+            <div class="value-number">02</div>
+            <h3>Diligence</h3>
+            <p>
+              Approaching assignments with care, attention
+              to detail and a structured working process.
+            </p>
+          </article>
+
+          <article class="value-card">
+            <div class="value-number">03</div>
+            <h3>Confidentiality</h3>
+            <p>
+              Treating client information with discretion
+              and maintaining appropriate professional safeguards.
+            </p>
+          </article>
+
+          <article class="value-card">
+            <div class="value-number">04</div>
+            <h3>Clarity</h3>
+            <p>
+              Communicating relevant matters and requirements
+              in a clear and understandable manner.
+            </p>
+          </article>
+
+          <article class="value-card">
+            <div class="value-number">05</div>
+            <h3>Compliance</h3>
+            <p>
+              Giving due consideration to applicable laws,
+              regulations and professional standards.
+            </p>
+          </article>
+
+          <article class="value-card">
+            <div class="value-number">06</div>
+            <h3>Commitment</h3>
+            <p>
+              Giving assignments the attention and
+              professional care they require.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section credentials">
+      <div class="container credentials-grid">
+
+        <div class="credentials-intro">
+          <div class="section-kicker">Professional credentials</div>
+          <h2 class="section-title">
+            Knowledge supported by professional learning.
+          </h2>
+          <div class="gold-line"></div>
+          <p>
+            Professional qualifications and continuing learning
+            support the practice's work across assurance,
+            taxation and compliance.
+          </p>
+        </div>
+
+        <ul class="credential-list">
+          <li>Chartered Accountant (ACA)</li>
+          <li>Bachelor of Commerce (B.Com.)</li>
+          <li>Certificate in Internal Audit – ICAI</li>
+          <li>Certificate in Concurrent Audit – ICAI</li>
+          <li>Social Impact Assessor – Institute of Social Auditors of India</li>
+          <li>Certificate in CSR Reporting and Impact Assessment – ICAI</li>
+        </ul>
+
+      </div>
+    </section>
+
+    <section class="section approach">
+      <div class="container">
+
+        <div class="section-kicker">Our approach</div>
+
+        <h2 class="section-title">
+          Understanding the assignment before delivering the work.
+        </h2>
+
+        <div class="approach-box">
+          <p>
+            Each professional engagement is approached with
+            an understanding of its scope, applicable requirements
+            and relevant facts. We value professional ethics,
+            confidentiality, timely communication and a careful
+            understanding of applicable laws and regulations.
+            Services are undertaken subject to agreed engagement
+            terms and applicable professional standards.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <h2>Explore our professional services</h2>
+        <p>
+          Learn more about the areas in which our practice
+          undertakes professional assignments.
+        </p>
+        <a class="button" href="services.html">VIEW OUR SERVICES</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">PARSHARAMA GOUD &amp; CO.</div>
+          <div class="footer-location">Chartered Accountants · Nizampet, Hyderabad</div>
+        </div>
+
+        <div class="footer-location">
+          <a href="mailto:caparsharamagoud@gmail.com">
+            caparsharamagoud@gmail.com
+          </a>
+          &nbsp; | &nbsp;
+          <a href="tel:+918686016696">+91 86860 16696</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © <span id="year"></span> PARSHARAMA GOUD &amp; CO.
+        All rights reserved.
+        <br>
+        The information on this website is for general
+        informational purposes and does not constitute
+        professional advice or solicitation.
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
