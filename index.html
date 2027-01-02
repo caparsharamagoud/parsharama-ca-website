@@ -152,6 +152,7 @@
     .nav-links a:hover {
       color: var(--gold);
     }
+    .menu-toggle{display:none;border:1px solid var(--line);background:white;color:var(--navy);font-size:23px;width:42px;height:40px;cursor:pointer;align-items:center;justify-content:center}
     .nav-contact {
       background: var(--navy);
       color: white;
@@ -513,14 +514,11 @@
         flex-wrap: wrap;
         padding: 15px 0;
       }
-      .nav-links {
-        order: 3;
-        width: 100%;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 17px;
-        padding-top: 8px;
-      }
+      .nav{position:relative}
+     .menu-toggle{display:flex}
+     .nav-links{display:none;position:absolute;top:100%;left:0;right:0;z-index:30;background:white;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;width:100%;padding:12px 6%;border-top:1px solid var(--line);box-shadow:0 12px 20px rgba(0,0,0,.08)}
+     .nav-links.is-open{display:flex}
+     .nav-links a{padding:10px 0;width:100%;border-bottom:1px solid var(--line)}
       .hero-grid,
       .about-grid,
       .approach-grid,
@@ -909,5 +907,11 @@
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
+<script>
+const menuToggle=document.querySelector(".menu-toggle");
+const navLinks=document.querySelector(".nav-links");
+menuToggle.addEventListener("click",function(){const isOpen=navLinks.classList.toggle("is-open");menuToggle.setAttribute("aria-expanded",isOpen);menuToggle.setAttribute("aria-label",isOpen?"Close navigation menu":"Open navigation menu");menuToggle.textContent=isOpen?"×":"☰";});
+navLinks.querySelectorAll("a").forEach(link=>link.addEventListener("click",function(){navLinks.classList.remove("is-open");menuToggle.setAttribute("aria-expanded","false");menuToggle.setAttribute("aria-label","Open navigation menu");menuToggle.textContent="☰";}));
+</script>
 </body>
 </html>
